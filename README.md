@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="sfxwave" width="100%">
 
-I build small tools that turn data into things you can see and use.
+**I make your tech do things it was never meant to do.**
 
 <a href="https://github.com/sfxwave/lyricast"><img src="https://raw.githubusercontent.com/sfxwave/lyricast/main/assets/banner.svg" alt="lyricast" width="100%"></a>
 
